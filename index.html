@@ -92,7 +92,7 @@
             supportUrl: "/support/",
             privacyUrl: "/privacy/",
             termsUrl: "/terms/",
-            logoImage: "https://vbqhlrrcapyuxegcroax.supabase.co/storage/v1/object/public/Assets/Re%20Eat%20Horizontal%20Logo.png",
+            logoImage: "/reeat-logo.png?v=f0b4ddc",
             todayScreenshot: "",
             planScreenshot: "",
             groceriesScreenshot: "",
@@ -974,7 +974,7 @@ function ReEatLanding(props) {
                 React.createElement("div", { className: "hero-copy" },
                     React.createElement("div", { className: "native-onboarding-symbol native-onboarding-symbol-image" },
                         React.createElement("img", {
-                            src: "https://vbqhlrrcapyuxegcroax.supabase.co/storage/v1/object/public/Assets/Re%20Eat%20Favicon.png",
+                            src: "/favicon-192x192.png",
                             alt: "Re:Eat",
                             style: {
                                 width: "100%",
@@ -1237,7 +1237,7 @@ const SITE_CSS = `
 .site-wordmark { font-family: var(--font-heading); font-size: 27px; line-height: 1; font-weight: 800; letter-spacing: -.055em; color: var(--re-navy); }
 .site-wordmark > span { color: var(--re-orange); }
 .site-wordmark-inverse { color: white; }
-.site-logo-image { height: 35px; width: auto; display: block; }
+.site-logo-image { height: 44px; width: auto; max-width: 100%; object-fit: contain; display: block; }
 .site-nav-links { display: flex; align-items: center; gap: 28px; }
 .site-nav-links a { color: var(--charcoal-black); font-size: 14px; font-weight: 600; text-decoration: none; transition: color .18s ease; }
 .site-nav-links a:hover { color: var(--re-teal); }
