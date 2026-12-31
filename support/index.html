@@ -108,11 +108,11 @@
 </main>
   <footer class="site-footer">
     <div class="footer-inner">
-      <div class="footer-copy"><strong>Re:Eat</strong><br />A shared household food system. © 2026 Re:Eat.</div>
+      <div class="footer-copy"><strong>Re:Eat</strong><br />A shared household food system. <br>© <span data-family-copyright-year></span> <a href="https://williamsiiifamily.com/" style="color:inherit">Williams III Family Enterprises LLC</a>. All rights reserved.<br>30 N Gould St · Ste R · Sheridan, WY 82801</div>
       <nav class="footer-links" aria-label="Footer navigation">
         <a href="/">Home</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a>
       </nav>
     </div>
   </footer>
-</body>
+<script>document.querySelectorAll("[data-family-copyright-year]").forEach(function(el){el.textContent=new Date().getFullYear();});</script></body>
 </html>
